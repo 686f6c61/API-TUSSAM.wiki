@@ -1,0 +1,1 @@
+Generada a partir de la [documentación del repositorio](https://github.com/686f6c61/API-TUSSAM/tree/main/docs): los cambios se proponen allí, no en la wiki. Proyecto independiente sin relación con TUSSAM. Licencia PolyForm Noncommercial 1.0.0.
